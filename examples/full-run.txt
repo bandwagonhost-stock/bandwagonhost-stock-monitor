@@ -1,0 +1,68 @@
+编号  套餐                        系列              库存
+44    20G KVM PROMO               KVM PROMO         缺货
+45    40G KVM PROMO               KVM PROMO         有货
+46    80G KVM PROMO               KVM PROMO         有货
+47    160G KVM PROMO              KVM PROMO         有货
+48    320G KVM PROMO              KVM PROMO         有货
+49    480G KVM PROMO              KVM PROMO         有货
+87    20G CN2 GIA-E               CN2 GIA-E         缺货
+88    40G CN2 GIA-E               CN2 GIA-E         有货
+89    80G CN2 GIA-E               CN2 GIA-E         有货
+90    160G CN2 GIA-E              CN2 GIA-E         有货
+91    320G CN2 GIA-E              CN2 GIA-E         有货
+92    640G CN2 GIA-E              CN2 GIA-E         有货
+93    1280G CN2 GIA-E             CN2 GIA-E         有货
+160   1280G CN2 GIA-E HIBW 15T    CN2 GIA-E         有货
+161   1280G CN2 GIA-E HIBW 20T    CN2 GIA-E         有货
+95    40G 香港 CN2 GIA            香港 CN2 GIA      有货
+96    80G 香港 CN2 GIA            香港 CN2 GIA      有货
+97    160G 香港 CN2 GIA           香港 CN2 GIA      有货
+98    320G 香港 CN2 GIA           香港 CN2 GIA      有货
+122   640G 香港 CN2 GIA           香港 CN2 GIA      有货
+124   1280G 香港 CN2 GIA          香港 CN2 GIA      有货
+108   40G 东京 CN2 GIA            东京 CN2 GIA      有货
+109   80G 东京 CN2 GIA            东京 CN2 GIA      有货
+110   160G 东京 CN2 GIA           东京 CN2 GIA      有货
+111   320G 东京 CN2 GIA           东京 CN2 GIA      有货
+123   640G 东京 CN2 GIA           东京 CN2 GIA      有货
+125   1280G 东京 CN2 GIA          东京 CN2 GIA      有货
+134   40G 大阪 CN2 GIA            大阪 CN2 GIA      有货
+135   80G 大阪 CN2 GIA            大阪 CN2 GIA      有货
+136   160G 大阪 CN2 GIA           大阪 CN2 GIA      有货
+137   320G 大阪 CN2 GIA           大阪 CN2 GIA      有货
+138   640G 大阪 CN2 GIA           大阪 CN2 GIA      有货
+139   1280G 大阪 CN2 GIA          大阪 CN2 GIA      有货
+173   40G 新加坡 CN2 GIA          新加坡 CN2 GIA    有货
+174   80G 新加坡 CN2 GIA          新加坡 CN2 GIA    有货
+175   160G 新加坡 CN2 GIA         新加坡 CN2 GIA    有货
+176   320G 新加坡 CN2 GIA         新加坡 CN2 GIA    有货
+177   640G 新加坡 CN2 GIA         新加坡 CN2 GIA    有货
+178   1280G 新加坡 CN2 GIA        新加坡 CN2 GIA    有货
+164   20G ECOMMERCE SLA           ECOMMERCE SLA     缺货
+165   40G ECOMMERCE SLA           ECOMMERCE SLA     有货
+166   80G ECOMMERCE SLA           ECOMMERCE SLA     有货
+167   160G ECOMMERCE SLA          ECOMMERCE SLA     有货
+168   320G ECOMMERCE SLA          ECOMMERCE SLA     有货
+169   640G ECOMMERCE SLA          ECOMMERCE SLA     有货
+170   1280G ECOMMERCE SLA         ECOMMERCE SLA     有货
+171   1280G ECOMMERCE HIBW 15T    ECOMMERCE SLA     有货
+172   1280G ECOMMERCE HIBW 20T    ECOMMERCE SLA     有货
+114   20G 迪拜                    迪拜              缺货
+115   40G 迪拜                    迪拜              有货
+116   80G 迪拜                    迪拜              有货
+117   160G 迪拜                   迪拜              有货
+118   320G 迪拜                   迪拜              有货
+119   640G 迪拜                   迪拜              有货
+120   1280G 迪拜                  迪拜              有货
+94    传家宝 CN2 GIA-E            限量版套餐        缺货
+149   The DC6 Plan                限量版套餐        缺货
+151   MINIBOX                     限量版套餐        不在公开列表，能加入购物车
+152   BIGGERBOX                   限量版套餐        不在公开列表，能加入购物车
+153   POWERBOX                    限量版套餐        缺货
+154   SAKURABOX                   限量版套餐        缺货
+156   BIGGERBOX-PRO               限量版套餐        缺货
+157   MEGABOX-PRO                 限量版套餐        缺货
+163   Tokyo Plan v2               限量版套餐        缺货
+
+共 64 款：有货 51，缺货 11，不在公开列表但能加入购物车 2
+第一次运行，已记下现在的库存；下次运行开始比较。

@@ -1,0 +1,8 @@
+编号  套餐                        系列              库存
+44    20G KVM PROMO               KVM PROMO         缺货
+45    40G KVM PROMO               KVM PROMO         有货
+
+共 2 款：有货 1，缺货 1，不在公开列表但能加入购物车 0
+
+搬瓦工补货：40G KVM PROMO（https://bwh81.net/cart.php?a=add&pid=45）
+收到提醒：搬瓦工补货：40G KVM PROMO（https://bwh81.net/cart.php?a=add&pid=45）

@@ -1,0 +1,322 @@
+[
+ {
+  "pid": 44,
+  "name": "20G KVM PROMO",
+  "series": "KVM PROMO"
+ },
+ {
+  "pid": 45,
+  "name": "40G KVM PROMO",
+  "series": "KVM PROMO"
+ },
+ {
+  "pid": 46,
+  "name": "80G KVM PROMO",
+  "series": "KVM PROMO"
+ },
+ {
+  "pid": 47,
+  "name": "160G KVM PROMO",
+  "series": "KVM PROMO"
+ },
+ {
+  "pid": 48,
+  "name": "320G KVM PROMO",
+  "series": "KVM PROMO"
+ },
+ {
+  "pid": 49,
+  "name": "480G KVM PROMO",
+  "series": "KVM PROMO"
+ },
+ {
+  "pid": 87,
+  "name": "20G CN2 GIA-E",
+  "series": "CN2 GIA-E"
+ },
+ {
+  "pid": 88,
+  "name": "40G CN2 GIA-E",
+  "series": "CN2 GIA-E"
+ },
+ {
+  "pid": 89,
+  "name": "80G CN2 GIA-E",
+  "series": "CN2 GIA-E"
+ },
+ {
+  "pid": 90,
+  "name": "160G CN2 GIA-E",
+  "series": "CN2 GIA-E"
+ },
+ {
+  "pid": 91,
+  "name": "320G CN2 GIA-E",
+  "series": "CN2 GIA-E"
+ },
+ {
+  "pid": 92,
+  "name": "640G CN2 GIA-E",
+  "series": "CN2 GIA-E"
+ },
+ {
+  "pid": 93,
+  "name": "1280G CN2 GIA-E",
+  "series": "CN2 GIA-E"
+ },
+ {
+  "pid": 160,
+  "name": "1280G CN2 GIA-E HIBW 15T",
+  "series": "CN2 GIA-E"
+ },
+ {
+  "pid": 161,
+  "name": "1280G CN2 GIA-E HIBW 20T",
+  "series": "CN2 GIA-E"
+ },
+ {
+  "pid": 95,
+  "name": "40G 香港 CN2 GIA",
+  "series": "香港 CN2 GIA"
+ },
+ {
+  "pid": 96,
+  "name": "80G 香港 CN2 GIA",
+  "series": "香港 CN2 GIA"
+ },
+ {
+  "pid": 97,
+  "name": "160G 香港 CN2 GIA",
+  "series": "香港 CN2 GIA"
+ },
+ {
+  "pid": 98,
+  "name": "320G 香港 CN2 GIA",
+  "series": "香港 CN2 GIA"
+ },
+ {
+  "pid": 122,
+  "name": "640G 香港 CN2 GIA",
+  "series": "香港 CN2 GIA"
+ },
+ {
+  "pid": 124,
+  "name": "1280G 香港 CN2 GIA",
+  "series": "香港 CN2 GIA"
+ },
+ {
+  "pid": 108,
+  "name": "40G 东京 CN2 GIA",
+  "series": "东京 CN2 GIA"
+ },
+ {
+  "pid": 109,
+  "name": "80G 东京 CN2 GIA",
+  "series": "东京 CN2 GIA"
+ },
+ {
+  "pid": 110,
+  "name": "160G 东京 CN2 GIA",
+  "series": "东京 CN2 GIA"
+ },
+ {
+  "pid": 111,
+  "name": "320G 东京 CN2 GIA",
+  "series": "东京 CN2 GIA"
+ },
+ {
+  "pid": 123,
+  "name": "640G 东京 CN2 GIA",
+  "series": "东京 CN2 GIA"
+ },
+ {
+  "pid": 125,
+  "name": "1280G 东京 CN2 GIA",
+  "series": "东京 CN2 GIA"
+ },
+ {
+  "pid": 134,
+  "name": "40G 大阪 CN2 GIA",
+  "series": "大阪 CN2 GIA"
+ },
+ {
+  "pid": 135,
+  "name": "80G 大阪 CN2 GIA",
+  "series": "大阪 CN2 GIA"
+ },
+ {
+  "pid": 136,
+  "name": "160G 大阪 CN2 GIA",
+  "series": "大阪 CN2 GIA"
+ },
+ {
+  "pid": 137,
+  "name": "320G 大阪 CN2 GIA",
+  "series": "大阪 CN2 GIA"
+ },
+ {
+  "pid": 138,
+  "name": "640G 大阪 CN2 GIA",
+  "series": "大阪 CN2 GIA"
+ },
+ {
+  "pid": 139,
+  "name": "1280G 大阪 CN2 GIA",
+  "series": "大阪 CN2 GIA"
+ },
+ {
+  "pid": 173,
+  "name": "40G 新加坡 CN2 GIA",
+  "series": "新加坡 CN2 GIA"
+ },
+ {
+  "pid": 174,
+  "name": "80G 新加坡 CN2 GIA",
+  "series": "新加坡 CN2 GIA"
+ },
+ {
+  "pid": 175,
+  "name": "160G 新加坡 CN2 GIA",
+  "series": "新加坡 CN2 GIA"
+ },
+ {
+  "pid": 176,
+  "name": "320G 新加坡 CN2 GIA",
+  "series": "新加坡 CN2 GIA"
+ },
+ {
+  "pid": 177,
+  "name": "640G 新加坡 CN2 GIA",
+  "series": "新加坡 CN2 GIA"
+ },
+ {
+  "pid": 178,
+  "name": "1280G 新加坡 CN2 GIA",
+  "series": "新加坡 CN2 GIA"
+ },
+ {
+  "pid": 164,
+  "name": "20G ECOMMERCE SLA",
+  "series": "ECOMMERCE SLA"
+ },
+ {
+  "pid": 165,
+  "name": "40G ECOMMERCE SLA",
+  "series": "ECOMMERCE SLA"
+ },
+ {
+  "pid": 166,
+  "name": "80G ECOMMERCE SLA",
+  "series": "ECOMMERCE SLA"
+ },
+ {
+  "pid": 167,
+  "name": "160G ECOMMERCE SLA",
+  "series": "ECOMMERCE SLA"
+ },
+ {
+  "pid": 168,
+  "name": "320G ECOMMERCE SLA",
+  "series": "ECOMMERCE SLA"
+ },
+ {
+  "pid": 169,
+  "name": "640G ECOMMERCE SLA",
+  "series": "ECOMMERCE SLA"
+ },
+ {
+  "pid": 170,
+  "name": "1280G ECOMMERCE SLA",
+  "series": "ECOMMERCE SLA"
+ },
+ {
+  "pid": 171,
+  "name": "1280G ECOMMERCE HIBW 15T",
+  "series": "ECOMMERCE SLA"
+ },
+ {
+  "pid": 172,
+  "name": "1280G ECOMMERCE HIBW 20T",
+  "series": "ECOMMERCE SLA"
+ },
+ {
+  "pid": 114,
+  "name": "20G 迪拜",
+  "series": "迪拜"
+ },
+ {
+  "pid": 115,
+  "name": "40G 迪拜",
+  "series": "迪拜"
+ },
+ {
+  "pid": 116,
+  "name": "80G 迪拜",
+  "series": "迪拜"
+ },
+ {
+  "pid": 117,
+  "name": "160G 迪拜",
+  "series": "迪拜"
+ },
+ {
+  "pid": 118,
+  "name": "320G 迪拜",
+  "series": "迪拜"
+ },
+ {
+  "pid": 119,
+  "name": "640G 迪拜",
+  "series": "迪拜"
+ },
+ {
+  "pid": 120,
+  "name": "1280G 迪拜",
+  "series": "迪拜"
+ },
+ {
+  "pid": 94,
+  "name": "传家宝 CN2 GIA-E",
+  "series": "限量版套餐"
+ },
+ {
+  "pid": 149,
+  "name": "The DC6 Plan",
+  "series": "限量版套餐"
+ },
+ {
+  "pid": 151,
+  "name": "MINIBOX",
+  "series": "限量版套餐"
+ },
+ {
+  "pid": 152,
+  "name": "BIGGERBOX",
+  "series": "限量版套餐"
+ },
+ {
+  "pid": 153,
+  "name": "POWERBOX",
+  "series": "限量版套餐"
+ },
+ {
+  "pid": 154,
+  "name": "SAKURABOX",
+  "series": "限量版套餐"
+ },
+ {
+  "pid": 156,
+  "name": "BIGGERBOX-PRO",
+  "series": "限量版套餐"
+ },
+ {
+  "pid": 157,
+  "name": "MEGABOX-PRO",
+  "series": "限量版套餐"
+ },
+ {
+  "pid": 163,
+  "name": "Tokyo Plan v2",
+  "series": "限量版套餐"
+ }
+]

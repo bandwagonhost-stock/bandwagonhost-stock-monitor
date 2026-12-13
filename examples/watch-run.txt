@@ -1,0 +1,7 @@
+编号  套餐                        系列              库存
+44    20G KVM PROMO               KVM PROMO         缺货
+87    20G CN2 GIA-E               CN2 GIA-E         缺货
+164   20G ECOMMERCE SLA           ECOMMERCE SLA     缺货
+
+共 3 款：有货 0，缺货 3，不在公开列表但能加入购物车 0
+和上一次比，没有补货。
