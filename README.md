@@ -1,6 +1,6 @@
 # 搬瓦工补货提醒脚本：一条命令查搬瓦工库存，缺货的套餐补货了自动通知
 
-**一条命令查清搬瓦工（BandwagonHost）每个套餐有没有货；交给定时任务，缺货的那款一补货就通知你，不用每天去刷购买页。** 2026 年 12 月第 2 周的结果：64 款里 51 款有货、11 款缺货，缺货的入门档是 20G KVM PROMO、20G CN2 GIA-E、20G ECOMMERCE SLA。不想等的，[40G CN2 GIA-E](https://www.bwg-cn88.com/9.html?f=gh-stock)（$89.99/季）现在能直接下单。
+**一条命令查清搬瓦工（BandwagonHost）每个套餐有没有货；交给定时任务，缺货的那款一补货就通知你，不用每天去刷购买页。** 2026 年 12 月第 2 周的结果：64 款里 51 款有货、11 款缺货、2 款要邀请码（限量版 MINIBOX、BIGGERBOX），缺货的入门档是 20G KVM PROMO、20G CN2 GIA-E、20G ECOMMERCE SLA。不想等的，[40G CN2 GIA-E](https://www.bwg-cn88.com/9.html?f=gh-stock)（$89.99/季）现在能直接下单。
 
 - 只用 Node.js 18 以上自带的功能，不装任何依赖
 - 只读公开的购买页，不登录、不下单、不要账号
